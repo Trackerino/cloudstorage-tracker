@@ -98,6 +98,20 @@
       "doNotCache": false
    },
    {
+      "uniqueFilename": "cde9a6cf9082466baf1badb6e6497581",
+      "filename": "DefaultCRD_AIPromptGame.ini",
+      "hash": "5797bd11f6637e718076d6a8c8e1f7a00c8985a9",
+      "hash256": "889eb9f938eceb48c9727bada2956c63a8a0256e1c704de83de14c3b36f522ba",
+      "length": 694,
+      "contentType": "application/octet-stream",
+      "uploaded": "2026-11-30T16:00:48.545Z",
+      "storageType": "DSS",
+      "storageIds": {
+         "DSS": "cloudstorage/Live/system/1/fd7d50633c134316b1b8adb442550aa1-cde9a6cf9082466baf1badb6e6497581"
+      },
+      "doNotCache": false
+   },
+   {
       "uniqueFilename": "9c4de33ac1c3412989ee2a4d2a53df0a",
       "filename": "DefaultDeviceProfiles.ini",
       "hash": "385a73d5989cd625b6ae4ef0d5ff3d13ade3e281",
