@@ -1,0 +1,117 @@
+{
+	"FileVersion": 1,
+	"SentryManifests": [
+		{
+			"GameFeatureSets": [
+				"Base",
+				"SolidWaveGFS",
+				"BrightCoilGFS",
+				"MeltedIronGFS"
+			],
+			"-": {
+				"AssetAllowLists": {
+					"VKCreateUGC": [
+						"/CRD_AIPrompt/SetupAssets/PID_CP_Devices_AIPrompt.PID_CP_Devices_AIPrompt"
+					]
+				},
+				"BlueprintAllowLists": {
+					"VKCreateUGC": [
+						"/CRD_AIPrompt/Device_AIPrompt.Device_AIPrompt_C"
+					]
+				}
+			},
+		},
+		{
+			"GameFeatureSets": [
+				"LimeGFS"
+			],
+			"+":
+			{
+				"AssetAllowLists":
+				{
+					"VKCreateUGC": [
+						"/Game/Athena/Items/Cosmetics/Characters/CID_Empty.CID_Empty"
+					]
+				}
+			}
+		},
+		{
+			"+": {
+				"AssetAllowLists": {
+					"VKCreateUGC": [
+						"/Game/Environments/Props/ShootingTargets/Materials/MI_ShootingTargets.MI_ShootingTargets",
+						"/Game/Environments/Artemis/Props/Suburban/Suburban_SportsPiles_A/Meshes/SM_Suburban_SportsPile_C.SM_Suburban_SportsPile_C"
+					]
+				}
+			}
+		},
+		{
+			"+": {
+                "AssetAllowLists": {
+                    "VKCreateUGCEpicDeveloper": [
+                        "/SpriteLibrary_Ch7S4/UI/T_Icon_BR_Creature_Sprite_Birthday_BountyHunter.T_Icon_BR_Creature_Sprite_Birthday_BountyHunter",
+                        "/SpriteLibrary_Ch7S4/UI/T_Icon_BR_Creature_Sprite_Birthday_BountyHunter_L.T_Icon_BR_Creature_Sprite_Birthday_BountyHunter_L",
+                        "/SpriteLibrary_Ch7S4/UI/T_Icon_BR_Creature_Sprite_WinnerC_BountyHunter.T_Icon_BR_Creature_Sprite_WinnerC_BountyHunter",
+                        "/SpriteLibrary_Ch7S4/UI/T_Icon_BR_Creature_Sprite_WinnerC_BountyHunter_L.T_Icon_BR_Creature_Sprite_WinnerC_BountyHunter_L",
+                        "/SpriteLibrary_Ch7S4/UI/T_Icon_BR_Creature_Sprite_BodySlam_BountyHunter.T_Icon_BR_Creature_Sprite_BodySlam_BountyHunter",
+                        "/SpriteLibrary_Ch7S4/UI/T_Icon_BR_Creature_Sprite_BodySlam_BountyHunter_L.T_Icon_BR_Creature_Sprite_BodySlam_BountyHunter_L",
+                        "/SpriteLibrary_Ch7S4/UI/T_Icon_BR_Creature_Sprite_WinnerB_BountyHunter.T_Icon_BR_Creature_Sprite_WinnerB_BountyHunter",
+                        "/SpriteLibrary_Ch7S4/UI/T_Icon_BR_Creature_Sprite_WinnerB_BountyHunter_L.T_Icon_BR_Creature_Sprite_WinnerB_BountyHunter_L",
+                        "/SpriteLibrary_Ch7S4/UI/T_Icon_BR_Creature_Sprite_WinnerA_BountyHunter.T_Icon_BR_Creature_Sprite_WinnerA_BountyHunter",
+                        "/SpriteLibrary_Ch7S4/UI/T_Icon_BR_Creature_Sprite_WinnerA_BountyHunter_L.T_Icon_BR_Creature_Sprite_WinnerA_BountyHunter_L",
+                        "/SpriteLibrary_Ch7S4/UI/T_Icon_BR_Creature_Sprite_BushRanger_BountyHunter.T_Icon_BR_Creature_Sprite_BushRanger_BountyHunter",
+                        "/SpriteLibrary_Ch7S4/UI/T_Icon_BR_Creature_Sprite_BushRanger_BountyHunter_L.T_Icon_BR_Creature_Sprite_BushRanger_BountyHunter_L",
+                        "/SpriteLibrary_Ch7S4/UI/T_Icon_BR_Creature_Sprite_StormScout_BountyHunter.T_Icon_BR_Creature_Sprite_StormScout_BountyHunter",
+                        "/SpriteLibrary_Ch7S4/UI/T_Icon_BR_Creature_Sprite_StormScout_BountyHunter_L.T_Icon_BR_Creature_Sprite_StormScout_BountyHunter_L",
+                        "/SpriteLibrary_Ch7S4/UI/T_Icon_BR_Creature_Sprite_ReloadOverTime_BountyHunter.T_Icon_BR_Creature_Sprite_ReloadOverTime_BountyHunter",
+                        "/SpriteLibrary_Ch7S4/UI/T_Icon_BR_Creature_Sprite_ReloadOverTime_BountyHunter_L.T_Icon_BR_Creature_Sprite_ReloadOverTime_BountyHunter_L",
+                        "/SpriteLibrary_Ch7S4/UI/T_Icon_BR_Creature_Sprite_Crown_BountyHunter.T_Icon_BR_Creature_Sprite_Crown_BountyHunter",
+                        "/SpriteLibrary_Ch7S4/UI/T_Icon_BR_Creature_Sprite_Crown_BountyHunter_L.T_Icon_BR_Creature_Sprite_Crown_BountyHunter_L",
+                        "/SpriteLibrary_Ch7S4/UI/T_Icon_BR_Creature_Sprite_Overshield_BountyHunter.T_Icon_BR_Creature_Sprite_Overshield_BountyHunter",
+                        "/SpriteLibrary_Ch7S4/UI/T_Icon_BR_Creature_Sprite_Overshield_BountyHunter_L.T_Icon_BR_Creature_Sprite_Overshield_BountyHunter_L",
+                        "/SpriteLibrary_Ch7S4/UI/T_Icon_BR_Creature_Sprite_NarrowFleaMonkey_BountyHunter.T_Icon_BR_Creature_Sprite_NarrowFleaMonkey_BountyHunter",
+                        "/SpriteLibrary_Ch7S4/UI/T_Icon_BR_Creature_Sprite_NarrowFleaMonkey_BountyHunter_L.T_Icon_BR_Creature_Sprite_NarrowFleaMonkey_BountyHunter_L",
+                        "/SpriteLibrary_Ch7S4/UI/T_Icon_BR_Creature_Sprite_DoubleJump_BountyHunter.T_Icon_BR_Creature_Sprite_DoubleJump_BountyHunter",
+                        "/SpriteLibrary_Ch7S4/UI/T_Icon_BR_Creature_Sprite_DoubleJump_BountyHunter_L.T_Icon_BR_Creature_Sprite_DoubleJump_BountyHunter_L",
+                        "/SpriteLibrary_Ch7S4/UI/T_Icon_BR_Creature_Sprite_NarrowFlea_BountyHunter.T_Icon_BR_Creature_Sprite_NarrowFlea_BountyHunter",
+                        "/SpriteLibrary_Ch7S4/UI/T_Icon_BR_Creature_Sprite_NarrowFlea_BountyHunter_L.T_Icon_BR_Creature_Sprite_NarrowFlea_BountyHunter_L",
+                        "/SpriteLibrary_Ch7S4/UI/T_Icon_BR_Creature_Sprite_Klombo_BountyHunter.T_Icon_BR_Creature_Sprite_Klombo_BountyHunter",
+                        "/SpriteLibrary_Ch7S4/UI/T_Icon_BR_Creature_Sprite_Klombo_BountyHunter_L.T_Icon_BR_Creature_Sprite_Klombo_BountyHunter_L",
+                        "/SpriteLibrary_Ch7S4/UI/T_Icon_BR_Creature_Sprite_Killswitch_BountyHunter.T_Icon_BR_Creature_Sprite_Killswitch_BountyHunter",
+                        "/SpriteLibrary_Ch7S4/UI/T_Icon_BR_Creature_Sprite_Killswitch_BountyHunter_L.T_Icon_BR_Creature_Sprite_Killswitch_BountyHunter_L",
+                        "/SpriteLibrary_Ch7S4/UI/T_Icon_BR_Creature_Sprite_Dwarf_BountyHunter.T_Icon_BR_Creature_Sprite_Dwarf_BountyHunter",
+                        "/SpriteLibrary_Ch7S4/UI/T_Icon_BR_Creature_Sprite_Dwarf_BountyHunter_L.T_Icon_BR_Creature_Sprite_Dwarf_BountyHunter_L",
+                        "/SpriteLibrary_Ch7S4/UI/T_Icon_BR_Creature_Sprite_Jonesy_BountyHunter.T_Icon_BR_Creature_Sprite_Jonesy_BountyHunter",
+                        "/SpriteLibrary_Ch7S4/UI/T_Icon_BR_Creature_Sprite_Jonesy_BountyHunter_L.T_Icon_BR_Creature_Sprite_Jonesy_BountyHunter_L",
+                        "/SpriteLibrary_Ch7S4/UI/T_Icon_BR_Creature_Sprite_IncreaseHeals_BountyHunter.T_Icon_BR_Creature_Sprite_IncreaseHeals_BountyHunter",
+                        "/SpriteLibrary_Ch7S4/UI/T_Icon_BR_Creature_Sprite_IncreaseHeals_BountyHunter_L.T_Icon_BR_Creature_Sprite_IncreaseHeals_BountyHunter_L",
+                        "/SpriteLibrary_Ch7S4/UI/T_Icon_BR_Creature_Sprite_8BitBlaster_BountyHunter.T_Icon_BR_Creature_Sprite_8BitBlaster_BountyHunter",
+                        "/SpriteLibrary_Ch7S4/UI/T_Icon_BR_Creature_Sprite_8BitBlaster_BountyHunter_L.T_Icon_BR_Creature_Sprite_8BitBlaster_BountyHunter_L",
+                        "/SpriteLibrary_Ch7S4/UI/T_Icon_BR_Creature_Sprite_GhostDamage_BountyHunter.T_Icon_BR_Creature_Sprite_GhostDamage_BountyHunter",
+                        "/SpriteLibrary_Ch7S4/UI/T_Icon_BR_Creature_Sprite_GhostDamage_BountyHunter_L.T_Icon_BR_Creature_Sprite_GhostDamage_BountyHunter_L",
+                        "/SpriteLibrary_Ch7S4/Assets/Materials/Sprite_BirthdayNine/MI_Sprite_BirthdayNine_Reaper.MI_Sprite_BirthdayNine_Reaper",
+                        "/SpriteLibrary_Ch7S4/Assets/Materials/Sprite_Onigiri/MI_Sprite_Onigiri_Reaper.MI_Sprite_Onigiri_Reaper",
+                        "/SpriteLibrary_Ch7S4/Assets/Materials/Sprite_BodySlam/MI_Sprite_BodySlam_Reaper.MI_Sprite_BodySlam_Reaper",
+                        "/SpriteLibrary_Ch7S4/Assets/Materials/Sprite_Xray/MI_Sprite_XRay_Reaper.MI_Sprite_XRay_Reaper",
+                        "/SpriteLibrary_Ch7S4/Assets/Materials/Sprite_Pond/MI_Sprite_Pond_Reaper.MI_Sprite_Pond_Reaper",
+                        "/SpriteLibrary_Ch7S4/Assets/Materials/Sprite_BushRanger/MI_Sprite_BushRanger_Reaper.MI_Sprite_BushRanger_Reaper",
+                        "/SpriteLibrary_Ch7S4/Assets/Materials/Sprite_StormScout/MI_Sprite_StormScout_Reaper.MI_Sprite_StormScout_Reaper",
+                        "/SpriteLibrary_Ch7S4/Assets/Materials/Sprite_NarrowFlea_Scribe/MI_Sprite_NarrowFlea_Scribe_Reaper.MI_Sprite_NarrowFlea_Scribe_Reaper",
+                        "/SpriteLibrary_Ch7S4/Assets/Materials/Sprite_Crown/MI_Sprite_Crown_Reaper.MI_Sprite_Crown_Reaper",
+                        "/SpriteLibrary_Ch7S4/Assets/Materials/Sprite_Overshield/MI_Sprite_Overshield_Reaper.MI_Sprite_Overshield_Reaper",
+                        "/SpriteLibrary_Ch7S4/Assets/Materials/Sprite_NarrowFlea_Monkey/MI_Sprite_NarrowFlea_Monkey_Reaper.MI_Sprite_NarrowFlea_Monkey_Reaper",
+                        "/SpriteLibrary_Ch7S4/Assets/Materials/Sprite_JazzJackrabbit/MI_Sprite_JazzJackrabbit_Reaper.MI_Sprite_JazzJackrabbit_Reaper",
+                        "/SpriteLibrary_Ch7S4/Assets/Materials/Sprite_NarrowFlea_Obsidian/MI_Sprite_NarrowFlea_Obsidian_Reaper.MI_Sprite_NarrowFlea_Obsidian_Reaper",
+                        "/SpriteLibrary_Ch7S4/Assets/Materials/Sprite_Klombo/MI_Sprite_Klombo_Reaper.MI_Sprite_Klombo_Reaper",
+                        "/SpriteLibrary_Ch7S4/Assets/Materials/Sprite_Killswitch/MI_Sprite_Killswitch_Reaper.MI_Sprite_Killswitch_Reaper",
+                        "/SpriteLibrary_Ch7S4/Assets/Materials/Sprite_Dwarf/MI_Sprite_Dwarf_Reaper.MI_Sprite_Dwarf_Reaper",
+                        "/SpriteLibrary_Ch7S4/Assets/Materials/Sprite_Jonesy/MI_Sprite_Jonesy_Reaper.MI_Sprite_Jonesy_Reaper",
+                        "/SpriteLibrary_Ch7S4/Assets/Materials/Sprite_ListDizzy/MI_Sprite_ListDizzy_Reaper.MI_Sprite_ListDizzy_Reaper",
+                        "/SpriteLibrary_Ch7S4/Assets/Materials/Sprite_EightBitBlaster/MI_Sprite_EightBitBlaster_Reaper.MI_Sprite_EightBitBlaster_Reaper",
+                        "/SpriteLibrary_Ch7S4/Assets/Materials/Sprite_ThawEpsom/MI_Sprite_ThawEpsom_Reaper.MI_Sprite_ThawEpsom_Reaper"
+                    ]
+                }
+            }
+        }
+	]
+}

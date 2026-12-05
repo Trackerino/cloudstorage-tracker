@@ -21,6 +21,38 @@
                ]
             }
          }
+      },
+      "HiddenPropertyClassPermissionList": {
+         "+": [
+            {
+               "Type": "/Script/Engine.AnimationAsset",
+               "AllowList": [
+                  "AssetUserDataEditorOnly"
+               ],
+               "DenyList": [],
+               "WarnForDisallowedPropertiesPhase": 1
+            }
+         ]
+      },
+      "AllowedEditorPreferencesSections": {
+         "General": {
+            "Names": {
+               "+": [
+                  "AIAssistantContextUser"
+               ]
+            }
+         }
       }
+   },
+   "PropertyEditorClassPermissionList": {
+      "+": [
+         {
+            "Type": "/Script/AIAssistantEditor.AIAssistantContextUser",
+            "DenyList": [
+               "Prompt",
+               "DefaultToolAccessPreference"
+            ]
+         }
+      ]
    }
 }
