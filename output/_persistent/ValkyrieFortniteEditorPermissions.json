@@ -22,18 +22,6 @@
             }
          }
       },
-      "HiddenPropertyClassPermissionList": {
-         "+": [
-            {
-               "Type": "/Script/Engine.AnimationAsset",
-               "AllowList": [
-                  "AssetUserDataEditorOnly"
-               ],
-               "DenyList": [],
-               "WarnForDisallowedPropertiesPhase": 1
-            }
-         ]
-      },
       "AllowedEditorPreferencesSections": {
          "General": {
             "Names": {
@@ -52,6 +40,18 @@
                "Prompt",
                "DefaultToolAccessPreference"
             ]
+         }
+      ]
+   },
+   "HiddenPropertyClassPermissionList": {
+      "+": [
+         {
+            "Type": "/Script/Engine.AnimationAsset",
+            "AllowList": [
+               "AssetUserDataEditorOnly"
+            ],
+            "DenyList": [],
+            "WarnForDisallowedPropertiesPhase": 1
          }
       ]
    }

@@ -772,14 +772,14 @@
    {
       "uniqueFilename": "bc1b3709e0094a799897981a04b76108",
       "filename": "ValkyrieFortniteEditorPermissions.json",
-      "hash": "5ed34586501876db2a671f5b0a9c5d617e153a1e",
-      "hash256": "7410d0a68d9e5573189fe60d5d44916071d354a89e25f91f2c98b2bd48fae58b",
-      "length": 1029,
+      "hash": "265108dd459faa66e2f36ac4336e51eebb029985",
+      "hash256": "68fb9adace417cbb3ebfb058a9881d53b9b89b717efec93666f32a8dd56c0e36",
+      "length": 1325,
       "contentType": "application/octet-stream",
-      "uploaded": "2026-12-05T20:06:46.857Z",
+      "uploaded": "2026-12-06T00:02:55.500Z",
       "storageType": "DSS",
       "storageIds": {
-         "DSS": "cloudstorage/Live/system/1/fa96536900934454b49f4afd8f2941c4-bc1b3709e0094a799897981a04b76108"
+         "DSS": "cloudstorage/Live/system/1/b36a833383464540acacf393712f5d2f-bc1b3709e0094a799897981a04b76108"
       },
       "doNotCache": false
    },
