@@ -800,14 +800,14 @@
    {
       "uniqueFilename": "49dc0a25becb4f5fb6745cd1a8c555ca",
       "filename": "ValkyrieSentryManifestHotfix.json",
-      "hash": "203a313dd2b4f16ce4fe14a47e6f7805af7788f0",
-      "hash256": "3de8460baff44342d40ae834ee4b673eabad4532ccaeb107a56e6e9b60f44f07",
-      "length": 9944,
+      "hash": "4fee898733e19a3a116e91aa4ae2c7cfcffc053d",
+      "hash256": "aefa7bf83b8c3771c7b891d947bba6d1d323f11a953b78d9f1b5139c04be3f3d",
+      "length": 9943,
       "contentType": "application/octet-stream",
-      "uploaded": "2026-12-05T20:06:45.360Z",
+      "uploaded": "2026-12-07T17:56:32.934Z",
       "storageType": "DSS",
       "storageIds": {
-         "DSS": "cloudstorage/Live/system/1/1dedc41ac64642138e019d62c2f72983-49dc0a25becb4f5fb6745cd1a8c555ca"
+         "DSS": "cloudstorage/Live/system/1/5f1449a90e2d486cba58319cb1d0e177-49dc0a25becb4f5fb6745cd1a8c555ca"
       },
       "doNotCache": false
    },
