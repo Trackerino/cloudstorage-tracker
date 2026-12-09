@@ -52,6 +52,12 @@
             ],
             "DenyList": [],
             "WarnForDisallowedPropertiesPhase": 1
+         },
+         {
+            "Type": "/Script/FortDelMarTrackRuntime.FortDelMarTrackSnapToSplinePointComponent",
+            "AllowList": [
+               "SplineToSnapTo"
+            ]
          }
       ]
    }
