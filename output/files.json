@@ -602,6 +602,20 @@
       "doNotCache": false
    },
    {
+      "uniqueFilename": "6e84c314b9064e0aa0f21d4770faed41",
+      "filename": "Switch_BrightCalmPersistenceEngine.ini",
+      "hash": "68bd70cae5b446d90f8d64815439b7b7e2c93d4f",
+      "hash256": "b44ac531ef4fcc426a0a3a6c7a09d1da6eee99ba3a51b9766870f5ca32bdd772",
+      "length": 226,
+      "contentType": "application/octet-stream",
+      "uploaded": "2026-12-30T16:26:38.300Z",
+      "storageType": "DSS",
+      "storageIds": {
+         "DSS": "cloudstorage/Live/system/1/12a33525b5e14e7183e66d993a1d550b-6e84c314b9064e0aa0f21d4770faed41"
+      },
+      "doNotCache": false
+   },
+   {
       "uniqueFilename": "b22d3cad8e4f4ceeb5c55442f691b165",
       "filename": "Switch_Engine.ini",
       "hash": "514dcc71bf9e5598ef626884fdce9c14d51b4227",
